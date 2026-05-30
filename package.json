@@ -1,0 +1,31 @@
+{
+  "name": "oh-my-pi-stack-todo",
+  "version": "1.0.0",
+  "description": "Subroutine-style task orchestration for oh-my-pi — save context, jump, restore.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "oh-my-pi",
+    "todo",
+    "stack",
+    "task-orchestration",
+    "subroutine"
+  ],
+  "pi": {
+    "extensions": [
+      "extensions/stack-todo"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fun10165/oh-my-pi-stack-todo.git"
+  },
+  "author": "Fun10165",
+  "license": "MIT",
+  "peerDependencies": {
+    "@oh-my-pi/pi-coding-agent": "*",
+    "@oh-my-pi/pi-ai": "*",
+    "@oh-my-pi/pi-tui": "*",
+    "zod": "*"
+  }
+}
